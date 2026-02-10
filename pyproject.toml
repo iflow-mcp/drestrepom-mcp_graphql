@@ -1,5 +1,5 @@
 [project]
-name = "mcp-graphql"
+name = "iflow-mcp_drestrepom-mcp-graphql"
 version = "0.4.1"
 description = "MCP server for GraphQL"
 readme = "README.md"
@@ -12,7 +12,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-graphql = "mcp_graphql:main"
+iflow-mcp_drestrepom-mcp-graphql = "mcp_graphql:main"
 
 [dependency-groups]
 dev = [
